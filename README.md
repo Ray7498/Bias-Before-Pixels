@@ -105,9 +105,8 @@ Checkpoints go to `MODELS/<MODEL>/checkpoints_<model>` (`..._race` for race). Pr
 python evaluate.py --preds_file MODELS/FLUX_2_KLEIN/RESULTS/TEST_preds_race.csv --attribute race
 ```
 
-Gender: KL divergence, total variation distance, Spearman correlation and 3-way bias-detection accuracy (threshold `--threshold`, default 0.3). Race: KL divergence, total variation distance and entropy correlation.
+Gender: KL divergence, total variation distance, Spearman correlation and 3-way bias-detection accuracy. Race: KL divergence, total variation distance and entropy correlation.
 
 ## Citation and license
 
 To be added.
-EOF
