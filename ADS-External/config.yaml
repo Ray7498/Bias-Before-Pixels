@@ -1,0 +1,31 @@
+# Data Settings
+data:
+  Model_Name: "FLUX_2_KLEIN" # "SDXL_TURBO" or "Z_IMAGE_TURBO"
+  seed: 42
+  max_length: 512
+
+# Model Settings
+model:
+  name: "google/t5-v1_1-xxl" # "google/t5-v1_1-large"
+  hidden_dim: 4096 # 1024 for T5-Large
+  dropout: 0.1
+  tie_word_embeddings: true
+  output: 2 # or 6 for Race
+
+# LoRA Settings
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.1
+  target_modules: ["q", "v"]
+
+# Training Settings
+training:
+  batch_size: 32
+  eval_batch_size: 32
+  lr: 0.0002
+  weight_decay: 0.01
+  epochs: 10
+  clip_grad_norm: 1.0
+  device: "cuda" # 'cuda' or 'cpu'
+  # checkpoints go to MODELS/<Model_Name>/checkpoints_<model_name> (..._race for race); add `checkpoint_name: <folder>` here to change the folder name

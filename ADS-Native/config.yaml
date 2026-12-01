@@ -1,0 +1,19 @@
+# Data Settings
+data:
+  Model_Name: "flux"   # "sdxl" or "zimage"
+  attribute: "gender"  # or "race"
+  seed: 42
+
+# Model Settings
+model:
+  pooling: "mean"      # "mean" or "last_token" (SDXL always uses "mean")
+  dropout: 0.1
+
+# Training Settings
+training:
+  batch_size: 256
+  max_epochs: 500
+  patience: 30         # early stopping: epochs without a better validation loss
+  # written as decimals: YAML reads 1e-4 as a string, not a number
+  learning_rates: [0.0001, 0.0005, 0.001, 0.005, 0.01]
+  weight_decays: [0.0, 0.00001, 0.0001, 0.001, 0.01, 0.1]
