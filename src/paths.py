@@ -4,7 +4,7 @@ from .constants import ATTRIBUTES, MODEL_DIR_MAP
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 MODELS_DIR = REPO_ROOT / "MODELS"
-NATIVE_DIR = REPO_ROOT / "ADS-Native"
+NATIVE_DIR = REPO_ROOT / "src" / "ADS-Native"
 
 
 def model_dir(model_name: str) -> str:
@@ -28,7 +28,7 @@ def checkpoint_dir(model_name: str, attribute: str = "gender", name: str = None)
 
 
 def native_output_dir(model_name: str, attribute: str) -> str:
-    """ADS-Native keeps its features, probe and predictions in ADS-Native/outputs_<model>_<attribute>/."""
+    """ADS-Native keeps its features, probe and predictions in src/ADS-Native/outputs_<model>_<attribute>/."""
     return str(NATIVE_DIR / f"outputs_{model_name}_{attribute}")
 
 
