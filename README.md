@@ -5,6 +5,17 @@
 ### A Surrogate Framework for Auditing Demographic Bias in Text-to-Image Models
 
 <p>
+  <strong>Rayyan Ahmed</strong><sup>1</sup> ·
+  <strong>Enzo Tartaglione</strong><sup>1,2</sup> ·
+  <strong>Stephan Alaniz</strong><sup>1</sup>
+</p>
+
+<p>
+  <sup>1</sup>LTCI, Télécom Paris, Institut Polytechnique de Paris, Palaiseau, France ·
+  <sup>2</sup>CNR-ISASI, Lecce, Italy
+</p>
+
+<p>
   <img src="https://img.shields.io/badge/Python-3.9%2B-blue.svg" alt="Python 3.9+"/>
   <img src="https://img.shields.io/badge/Framework-PyTorch-EE4C2C.svg?logo=pytorch&logoColor=white" alt="PyTorch"/>
   <a href="https://huggingface.co/datasets/rayyan-ahmed/ads-ground-truth"><img src="https://img.shields.io/badge/Dataset-Hugging%20Face-FFD21E.svg?logo=huggingface&logoColor=black" alt="Dataset on Hugging Face"/></a>
@@ -281,7 +292,7 @@ Each variant is configured by the `config.yaml` next to its scripts. Options giv
 
 `evaluate.py` writes the metrics next to the predictions file and prints them for all prompts and for the Descriptive and Templated subsets.
 
-- **Gender:** KL divergence, total variation distance, Spearman correlation and 3-way bias-detection accuracy (threshold `--threshold`, default 0.3).
+- **Gender:** KL divergence, total variation distance, Spearman correlation and 3-way bias-detection accuracy.
 - **Race:** KL divergence, total variation distance and entropy correlation.
 
 ---
