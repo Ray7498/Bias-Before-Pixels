@@ -19,10 +19,11 @@
   <img src="https://img.shields.io/badge/Python-3.9%2B-blue.svg" alt="Python 3.9+"/>
   <img src="https://img.shields.io/badge/Framework-PyTorch-EE4C2C.svg?logo=pytorch&logoColor=white" alt="PyTorch"/>
   <a href="https://huggingface.co/datasets/rayyan-ahmed/ads-ground-truth"><img src="https://img.shields.io/badge/Dataset-Hugging%20Face-FFD21E.svg?logo=huggingface&logoColor=black" alt="Dataset on Hugging Face"/></a>
-  <img src="https://img.shields.io/badge/Paper-coming%20soon-lightgrey.svg" alt="Paper: coming soon"/>
+  <a href="https://arxiv.org/abs/2612.03974"><img src="https://img.shields.io/badge/arXiv-2612.03974-b31b1b.svg?logo=arxiv&logoColor=white" alt="arXiv:2612.03974"/></a>
 </p>
 
 <p>
+  <a href="https://arxiv.org/abs/2612.03974">Paper</a> ·
   <a href="#-overview">Overview</a> ·
   <a href="#-installation">Installation</a> ·
   <a href="#-data">Data</a> ·
@@ -317,7 +318,19 @@ Each variant is configured by the `config.yaml` next to its scripts. Options giv
 
 ## 📝 Citation
 
-To be added.
+If you use this code or data, please cite the paper ([arXiv:2612.03974](https://arxiv.org/abs/2612.03974)):
+
+```bibtex
+@misc{ahmed2026biaspixelssurrogateframework,
+      title={Bias Before Pixels: A Surrogate Framework for Auditing Demographic Bias in Text-to-Image Models},
+      author={Rayyan Ahmed and Enzo Tartaglione and Stephan Alaniz},
+      year={2026},
+      eprint={2612.03974},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.03974},
+}
+```
 
 ---
 
