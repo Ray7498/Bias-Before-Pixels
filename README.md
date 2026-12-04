@@ -336,4 +336,6 @@ If you use this code or data, please cite the paper ([arXiv:2612.03974](https://
 
 ## 📄 License
 
-To be added.
+- **Code:** [MIT License](LICENSE).
+- **Ground-truth data** ([`rayyan-ahmed/ads-ground-truth`](https://huggingface.co/datasets/rayyan-ahmed/ads-ground-truth)): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), intended for research use. The prompts are derived from [Human Caption-HQ](https://huggingface.co/datasets/OpenFace-CQUPT/HumanCaption-HQ-311K), [FaceCaption-15M](https://huggingface.co/datasets/OpenFace-CQUPT/FaceCaption-15M) and the prompt corpus of [Girrbach et al. (2025)](https://arxiv.org/abs/2503.23398); please credit them as well.
+- **Models:** the text-to-image and T5 models are not part of this repository and keep their own licenses (see their Hugging Face pages).
